@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1d3f94" />
+    <meta name="description" content="Look after Modry, 40, who never leaves his flat." />
+    <title>SimsXD: Modry's flat</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l10 14-10 14L6 16z' fill='%232f6bff'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <canvas id="view" aria-label="Modry's flat in 3D. Click furniture to give Modry something to do."></canvas>
+
+    <header class="top">
+      <div class="card clock">
+        <strong id="time">08:00</strong>
+        <span id="day">Day 1</span>
+        <div class="speeds" role="group" aria-label="Game speed">
+          <button data-speed="0" aria-label="Pause" title="Pause (Space)">II</button>
+          <button data-speed="1" title="Normal speed (1)">1×</button>
+          <button data-speed="4" title="Fast (2)">4×</button>
+          <button data-speed="20" title="Fastest (3)">20×</button>
+        </div>
+      </div>
+      <div class="card stock">
+        <span><b id="money">150</b> zł</span>
+        <span><b id="food">5</b> <span id="food-unit">portions</span></span>
+      </div>
+      <div class="card tools">
+        <button id="walls" title="Change how walls are shown (V)">Walls: cutaway</button>
+        <button id="follow" aria-pressed="false" title="Keep the camera on Modry (F)">Follow</button>
+        <button id="freewill" aria-pressed="true" title="Let Modry decide when he has nothing to do">Free will</button>
+        <button id="restart">New game</button>
+      </div>
+    </header>
+
+    <div id="toasts" role="status"></div>
+    <div id="bubble" hidden></div>
+    <div id="tip" hidden></div>
+    <div id="menu" role="menu" hidden></div>
+
+    <footer class="panel">
+      <ol id="queue" aria-label="What Modry is doing"></ol>
+      <div class="card person">
+        <button id="self" class="who" title="Things Modry can do on his own">
+          <span class="gem" id="gem"></span>
+          <span><strong>Modry</strong><small>40, <span id="mood">fine</span></small></span>
+        </button>
+        <div id="needs"></div>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
